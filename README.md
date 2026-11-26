@@ -14,7 +14,7 @@ Entry for [Funniest Lost Sock Status Update](https://make.fun/c/u-eager-stork-81
 
 ## How it works
 
-`main.py` writes the line, exactly as written, to `/output/entry.txt` (UTF-8, one line, no trailing newline), after validating it against the competition gate: 1–120 characters, not only white space, single line.
+`main.py` writes the line, exactly as written, to `/output/entry.txt` (UTF-8, one line, no trailing newline), after validating it against the competition gate: 1–120 characters, not only white space, single line. The output is verified to be exactly 109 characters with no trailing newline.
 
 ```sh
 python3 main.py
