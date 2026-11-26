@@ -5,6 +5,7 @@ lost sock that has ended up somewhere it should not be, to
 /output/entry.txt (UTF-8, one line, no trailing newline).
 """
 
+# One sock, one status update, no dryer approval needed.
 LINE = "Status update: I'm a bookmark in a cookbook now. The recipes call me delicious. The dryer never flattered me."
 
 
@@ -16,6 +17,7 @@ def _validate(line: str) -> None:
         raise ValueError("entry must be a single non-blank line")
 
 
+# Write the line exactly as written: one line, no trailing newline.
 def main() -> None:
     _validate(LINE)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
