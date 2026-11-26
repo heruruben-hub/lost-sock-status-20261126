@@ -6,6 +6,7 @@ lost sock that has ended up somewhere it should not be, to
 """
 
 # One sock, one status update, no dryer approval needed.
+# The sock quit the laundry and found a second life between the recipes.
 LINE = "Status update: I'm a bookmark in a cookbook now. The recipes call me delicious. The dryer never flattered me."
 
 
@@ -18,6 +19,7 @@ def _validate(line: str) -> None:
 
 
 # Write the line exactly as written: one line, no trailing newline.
+# Entry point: print the sock's latest whereabouts to the output file.
 def main() -> None:
     _validate(LINE)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
